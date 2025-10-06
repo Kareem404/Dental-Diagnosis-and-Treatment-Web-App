@@ -1,4 +1,4 @@
-# Dental-Diagnosis-and-Treatment-Web-App
+# Diagnose my Teeth
 A simple interface communicating with an AI model that diagnosis and suggests treatments for tooth using radiograph images.
 
 # 1. API
@@ -17,5 +17,5 @@ To access the model files, please using the following link:
 ```
 https://huggingface.co/Kareem-404/dental-diagnosis-and-treatment/tree/main
 ```
-# P.S
+# P.S.
 This Project was part of a research project. For more information, please visit this [github repo](https://github.com/akvnn/guiding-neural-nets)
